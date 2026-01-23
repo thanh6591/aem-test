@@ -3,6 +3,11 @@ Your project's description...
 
 ## Environments
 - Preview: https://main--{repo}--{owner}.aem.page/
+https://main--{repo}--{owner}.aem.page/
+
+# git@github.com:thanh6591/aem-test.git
+# https://main--aem-test--thanh6591.aem.page/
+
 - Live: https://main--{repo}--{owner}.aem.live/
 
 ## Documentation
